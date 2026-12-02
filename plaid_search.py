@@ -1,5 +1,5 @@
 import numpy as np
-from compression import decompress
+from neuro_compression import decompress
 from colbert_search import maxsim
 
 def search(q,docs,c,s,k=1000):
