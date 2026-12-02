@@ -8,7 +8,7 @@ from database import save
 import bm25_search as bm
 import dense_search as dense
 from colbert_search import ColBERT
-from compression import fit,compress
+from neuro_compression import fit,compress
 import plaid_search as plaid
 from hybrid_search import fuse
 from heatmap import draw
