@@ -1,0 +1,11 @@
+streamlit
+numpy
+pandas
+plotly
+psutil
+rank-bm25
+sentence-transformers
+transformers
+torch
+scikit-learn
+datasets
